@@ -1,5 +1,6 @@
 #!/bin/sh
 # Script to rename the class name of your ruleset in file/directory names.
+# Once you're settled with a name, feel free to delete this script.
 
 [ $2 ] || {
 	echo "old and new ruleset class name required, make sure it's capitalized camel case"
