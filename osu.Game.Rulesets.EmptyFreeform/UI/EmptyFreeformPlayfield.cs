@@ -1,19 +1,11 @@
 ﻿using osu.Framework.Allocation;
-using osu.Framework.Graphics;
 using osu.Game.Rulesets.UI;
 
-namespace osu.Game.Rulesets.EmptyFreeform.UI
+namespace osu.Game.Rulesets.EmptyFreeform.UI;
+
+[Cached]
+public partial class EmptyFreeformPlayfield : Playfield
 {
-    [Cached]
-    public partial class EmptyFreeformPlayfield : Playfield
-    {
-        [BackgroundDependencyLoader]
-        private void load()
-        {
-            AddRangeInternal(new Drawable[]
-            {
-                HitObjectContainer,
-            });
-        }
-    }
+	[BackgroundDependencyLoader]
+	private void load() => AddRangeInternal([HitObjectContainer]);
 }
